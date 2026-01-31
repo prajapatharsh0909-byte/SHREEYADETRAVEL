@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="SHREE YADE TRAVELS — reliable taxi service in Kherwara, Udaipur and Dungarpur. Book airport transfers, tourism trips, and events." />
+  <title>SHREE YADE TRAVELS</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    integrity="sha256-sA+e2k2ljkQvKA3vJ5+3s2rJq2gkQhZf+S3n5x0jtkM=" crossorigin=""/>
+
+  <style>
+    :root{--brand:#0b3d91;--accent:#118c4f;--bg:#fff;--text:#111}
+    html,body{height:100%}
+    body{font-family:Arial,Helvetica,sans-serif;margin:0;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+    header{background:var(--brand);color:#fff;padding:16px;text-align:center}
+    main{padding:16px}
+    .btn{background:var(--accent);color:#fff;padding:10px 14px;text-decoration:none;display:inline-block;border-radius:6px;border:none;cursor:pointer}
+    .box{border:1px solid #e0e0e0;padding:12px;margin-top:10px;border-radius:6px;background:#fafafa}
+    footer{background:#111;color:#fff;text-align:center;padding:10px;margin-top:20px}
+    a.phone{color:var(--brand);text-decoration:none}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:10px}
+    .gallery img{width:100%;height:140px;object-fit:cover;border-radius:6px;border:1px solid #ddd}
+    #map{height:300px;border-radius:6px;margin-top:10px}
+    .controls{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+    .note{font-size:0.9rem;color:#333;margin-top:6px}
+    @media(min-width:700px){ main{max-width:900px;margin:0 auto} }
+  </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "TaxiService",
+    "name": "SHREE YADE TRAVELS",
+    "telephone": "+918233169653",
+    "areaServed": ["Kherwara","Udaipur","Dungarpur"],
+    "url": "",
+    "description": "Taxi and transport service offering airport transfers, tourism trips and event transfers."
+  }
+  </script>
+</head>
+
+<body>
+  <header>
+    <h1 style="margin:.2rem 0;font-size:1.4rem">SHREE YADE TRAVELS</h1>
+    <p style="margin:0.2rem 0">Kherwara • Udaipur • Dungarpur</p>
+  </header>
+
+  <main>
+    <article aria-labelledby="vehicle-title">
+      <h2 id="vehicle-title">🚗 Mahindra TUV300</h2>
+      <div class="box">
+        <p>✔ 7 Seater AC SUV</p>
+        <p>✔ Airport | Tourism | Wedding</p>
+        <p><strong>₹14/km | Driver Included</strong></p>
+        <p>
+          <a class="btn" href="https://wa.me/918233169653" target="_blank" rel="noopener noreferrer"
+             aria-label="Book on WhatsApp +91 82331 69653">Book on WhatsApp</a>
+        </p>
+      </div>
+    </article>
+
+    <section aria-labelledby="routes-heading">
+      <h3 id="routes-heading">📍 Popular Routes</h3>
+      <ul>
+        <li>Kherwara → Udaipur Airport</li>
+        <li>Kherwara → Ahmedabad Airport</li>
+        <li>Dungarpur → Udaipur</li>
+        <li>Mount Abu Trip</li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="gallery-heading">
+      <h3 id="gallery-heading">📸 Photos — Vehicle & Places</h3>
+      <p class="note">Replace the files in /images/ with your real photos. Filenames used below are vehicle1.jpg, vehicle2.jpg, udaipur1.jpg, ahmedabad1.jpg — add more as needed.</p>
+      <div class="gallery" id="gallery">
+        <img src="images/vehicle1.jpg" alt="Mahindra TUV300 — front view" onerror="this.style.opacity=.3;this.alt='Image missing - replace images/vehicle1.jpg'">
+        <img src="images/vehicle2.jpg" alt="Interior — 7 seater" onerror="this.style.opacity=.3;this.alt='Image missing - replace images/vehicle2.jpg'">
+        <img src="images/udaipur1.jpg" alt="Udaipur — city view" onerror="this.style.opacity=.3;this.alt='Image missing - replace images/udaipur1.jpg'">
+        <img src="images/ahmedabad1.jpg" alt="Ahmedabad Airport" onerror="this.style.opacity=.3;this.alt='Image missing - replace images/ahmedabad1.jpg'">
+      </div>
+    </section>
+
+    <section aria-labelledby="contact-heading">
+      <h3 id="contact-heading">📞 Contact & Live Location</h3>
+      <p>Call / WhatsApp: <a class="phone" href="tel:+918233169653" aria-label="Call +91 82331 69653">+91 82331 69653</a></p>
+
+      <div class="box" id
